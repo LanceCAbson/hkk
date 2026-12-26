@@ -3,5 +3,10 @@
   "latest": "",
   "routes": [],
   "places": {},
-  "letters": []
+  "letters": [],
+  "small": {
+    "on": true,
+    "look": "pale",
+    "count": 12
+  }
 }
